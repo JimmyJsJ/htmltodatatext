@@ -1,0 +1,26 @@
+<!DOCTYPE html
+<html lang="en">
+<head>\
+  <meta charset="UTF-8">
+  <title?HTML to DATA URL</title>
+</head>
+<body>
+  <h1>HTML to Data URL</h1>
+
+  <textarea id="html-input" rows="8" cols="50" placeholder="Paste HTML here..."></textarea>
+  <br>
+  <button id="convert-btn">Convert</button>
+  <br>
+  <textarea id="data-output" rows="8" cols="50" readonly placeholder="Data URL output..."></textarea>
+
+  <script>
+    const input = document.getElementById("html-input");
+    const output = document.getElementById("data-output");
+    const btn = document.getElementById("convert-btn");
+
+ btn.addEventListener("click", () => {
+      output.value = "data:text/html;charset=utf-8," + encodeURIComponent(input.value);
+    });
+  </script>
+</body>
+</html>
