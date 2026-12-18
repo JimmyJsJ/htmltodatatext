@@ -1,17 +1,29 @@
-<!DOCTYPE html
+<!DOCTYPE html>
 <html lang="en">
 <head>\
   <meta charset="UTF-8">
-  <title?HTML to DATA URL</title>
+  <title?Html to Data URL</title>
+    <style>
+      body {
+         display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+  </style>
+    </style>
 </head>
 <body>
-  <h1>HTML to Data URL</h1>
+  <h1>Html to Data URL</h1>
 
-  <textarea id="html-input" rows="8" cols="50" placeholder="Paste HTML here..."></textarea>
+  <textarea id="html-input" rows="8" cols="50" placeholder="Html here"></textarea>
   <br>
   <button id="convert-btn">Convert</button>
   <br>
-  <textarea id="data-output" rows="8" cols="50" readonly placeholder="Data URL output..."></textarea>
+  <textarea id="data-output" rows="8" cols="50" readonly placeholder="Data URL"></textarea>
 
   <script>
     const input = document.getElementById("html-input");
